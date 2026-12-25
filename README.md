@@ -1,12 +1,12 @@
 # Shadow a Leader
 
-Two static pages. No build step.
+Two separate static websites. No build step.
 
-- `index.html`: student page (`/`)
-- `leaders/index.html`: leader page (`/leaders`)
-- `style.css`: ISB fonts and colours are set at the top
-- `images/`, `fonts/`
+- `students/`: student website, Vercel project `shadow-a-leader`
+- `leaders/`: leader website, Vercel project `shadow-a-leader-cxo`
 
-Push to `main` and Vercel redeploys. Both pages carry a `noindex` tag: remove it from each file once photo, quote and logo permissions are in place.
+Each folder has its own page, styles, fonts and images, so a shared change (such as the logo) must be made in both. Push to `main` and Vercel redeploys both sites.
 
-ISB's headline font, Reckless, is licensed. Ask ISB's brand team for the web font, then follow the note at the top of `style.css`.
+Both pages carry a `noindex` tag: remove it from each `index.html` once photo, quote and logo permissions are in place.
+
+ISB's headline font, Reckless, is licensed. Ask ISB's brand team for the web font, then follow the note at the top of each `style.css`.
