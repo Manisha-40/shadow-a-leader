@@ -100,6 +100,10 @@ section{padding:28px 0}.stu{display:grid;gap:14px}.stu .s{margin-top:10px}.top{p
 .people .co{height:66px}.people .co img{max-width:78%;max-height:42px}
 .c3 .card,.c4 .card,.two .card{height:100%}.bar img{width:104px}
 @media(max-width:860px){.ldr .co img{max-width:112px;max-height:42px}}
+/* Selection criteria and terms */
+.crit th:first-child{width:24%}.crit td:nth-child(2){width:90px;font-weight:700;color:var(--blue)}.crit tr>:last-child{background:none;font-weight:400;color:inherit}.crit thead tr>:last-child{font-weight:700;color:var(--blue)}
+#terms .card p,#terms .card li{font-size:16px}details a{color:var(--blue)}
+@media(max-width:560px){.crit thead{display:none}.crit tr{display:grid;grid-template-columns:1fr auto;padding:10px 0;border-bottom:1px solid var(--line)}.crit th,.crit td{border:0;padding:2px 0}.crit th:first-child,.crit td:nth-child(2){width:auto}.crit th{color:var(--blue)}.crit tr>:last-child{grid-column:1/-1}}
 /* A4 print */
 @page{size:A4;margin:9mm 11mm}
 @media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}body{font-size:10pt;line-height:1.42}nav{display:none}.in{max-width:none;padding:0}
@@ -129,3 +133,5 @@ body:has(#faqs) .top{padding-bottom:7mm}body:has(#faqs) h1{font-size:27pt}body:h
 body:has(#say) .in>*{margin-bottom:2.8mm}body:has(#say) section{padding-bottom:4mm}body:has(#say) .duo img{height:52mm}body:has(#say) blockquote p{font-size:12pt}
 #say,#ask,#history{break-inside:avoid}#why h2,#why h3{break-after:avoid}#why blockquote,#why .cards{break-inside:avoid}
 body:has(#stories) #day{break-before:auto}#faqs .faqs{gap:2mm!important}#faqs details{padding:1mm 3.5mm 1.5mm!important}#faqs summary{font-size:10pt!important}#faqs details p{font-size:9.5pt!important;padding-bottom:0}#apply li{padding:2.5mm!important}body:has(#say) .duo{break-inside:avoid}body:has(#say) .people figure>img{aspect-ratio:4/3}#leaders~.dark,.dark{padding-top:3mm}body:has(#say) .ldr{padding:2mm 3mm!important}body:has(#say) blockquote{padding:3mm!important}body:has(#say) blockquote p{font-size:11pt;margin-bottom:1.5mm}body:has(#say) section{padding-top:3mm;padding-bottom:3mm}body:has(#say) .duo img{height:42mm}body:has(#say) main>:first-child,body:has(#say) main>:first-child .in{padding-top:2mm!important;padding-bottom:1mm!important;min-height:0!important}body:has(#say) main>:first-child figure{max-width:72mm;margin-left:auto}#say{padding-top:2mm!important}}
+@media print{.crit thead{display:table-header-group}.crit tr{display:table-row}.crit th,.crit td{padding:1.8mm 2.5mm;border-bottom:1px solid var(--line);font-size:9.5pt}
+#apply .steps{grid-template-columns:1fr 1fr}#terms .card p,#terms .card li{font-size:9pt}#terms,#faqs{break-inside:auto}#terms .in>p{font-size:10pt}body:has(#terms) #apply .steps{grid-template-columns:1fr 1.7fr}body:has(#terms) #apply .steps li{padding:1.8mm 2.5mm!important}body:has(#terms) #apply .steps p{font-size:9pt}body:has(#terms) .crit th,body:has(#terms) .crit td{padding:1.1mm 2.5mm;font-size:9pt}body:has(#terms) #apply,body:has(#terms) #terms{padding-bottom:1mm}body:has(#terms) #faqs .faqs{grid-template-columns:repeat(3,1fr)}body:has(#terms) #faqs details p{font-size:9pt!important}#terms .card{padding:1.8mm 2.8mm}body:has(#terms) #faqs details:nth-child(4){grid-column:1/-1}}
